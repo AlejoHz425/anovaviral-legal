@@ -19,8 +19,8 @@
     <div class="titular">
       <span class="etiqueta">Privacy Policy · Política de privacidad</span>
       <h1>How Auras Publicador handles your data</h1>
-      <p class="bajada">A private tool, used only by Auras to publish its own videos. It touches as little data as possible and keeps it on the owner's computer.</p>
-      <p class="fecha">Effective date: November 11, 2026 · Vigente desde el 11 de noviembre de 2026</p>
+      <p class="bajada">A private tool, used only by Auras to publish its own videos and to answer comments and messages sent to its own brands. It touches as little data as possible and keeps it on the owner's computer.</p>
+      <p class="fecha">Effective date: December 9, 2026 · Vigente desde el 9 de diciembre de 2026</p>
     </div>
   </div>
 </header>
@@ -33,7 +33,7 @@
   <p>Auras Publicador (“the app”) is an internal desktop tool built and operated by <strong>Auras</strong>, a marketing agency based in Lima, Peru (<a href="https://auras.pe">auras.pe</a>). Contact: <a href="mailto:hola@auras.pe">hola@auras.pe</a>.</p>
 
   <h3><span class="n">2</span>What the app does</h3>
-  <p>The app uploads videos, thumbnails and captions prepared by Auras to YouTube channels, Facebook Pages and TikTok accounts that Auras owns or manages. Each upload runs only after the account owner approves it. The app is not offered to the public and has no user sign-up.</p>
+  <p>The app uploads videos, thumbnails and captions prepared by Auras to YouTube channels, Facebook Pages and TikTok accounts that Auras owns or manages. Each upload runs only after the account owner approves it. It also reads comments and private messages that people send to the Facebook Pages and Instagram professional accounts of brands Auras owns (for example Kleio and Heroic), so the team can answer them from one inbox; every reply is written or reviewed by a person and is sent only after the brand owner approves it. The app is not offered to the public and has no user sign-up.</p>
 
   <h3><span class="n">3</span>Google user data we access</h3>
   <p>Through the YouTube Data API, with the owner's consent, the app requests two permissions:</p>
@@ -41,23 +41,34 @@
     <li><code>youtube.upload</code> — to upload the videos the owner approved.</li>
     <li><code>youtube.force-ssl</code> — to set the thumbnail and upload the captions of those same videos, and to read the channel's ID and name so the owner can confirm the right destination.</li>
   </ul>
-  <p>The app does not read your email, contacts, watch history, subscriptions, comments or any private video that it did not upload itself.</p>
+  <p>From Google, the app does not read your email, contacts, watch history, subscriptions, comments or any private video that it did not upload itself.</p>
+
+
+  <h3><span class="n">3b</span>Meta (Facebook and Instagram) data we access</h3>
+  <p>Through the Meta Graph API, with permissions granted by the brand's Business account, the app accesses only the brand's own assets:</p>
+  <ul>
+    <li><strong>Comments</strong> on the brand's posts and ads (<code>pages_read_user_content</code>, <code>pages_manage_engagement</code>, <code>instagram_manage_comments</code>): the comment text, its date and the public name of the person who wrote it, to answer it.</li>
+    <li><strong>Private messages</strong> sent to the brand on Messenger and Instagram Direct (<code>pages_messaging</code>, <code>instagram_manage_messages</code>): the last messages of each conversation and the sender's public name and ID, only to read them and send the approved answer within Meta's 24-hour messaging window.</li>
+    <li><strong>Publishing and statistics</strong> of the brand's own content (<code>pages_manage_posts</code>, <code>instagram_content_publish</code>, <code>read_insights</code>, <code>instagram_manage_insights</code>).</li>
+  </ul>
+  <p>The app never starts conversations, never sends promotional or bulk messages, and does not use message or comment data for advertising, profiling, selling or training artificial intelligence models. A customer who asks about prices, stock or payment is referred to the brand's WhatsApp.</p>
 
   <h3><span class="n">4</span>How we use it</h3>
   <p>Only to publish the content the owner approved, to the channel the owner chose when connecting the account. We do not use Google user data for advertising, profiling or analytics, we do not sell it, and we do not use it to train artificial intelligence models.</p>
   <div class="nota"><strong>Limited Use.</strong> Auras Publicador's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</div>
 
   <h3><span class="n">5</span>Where it is stored</h3>
-  <p>The access permission issued by Google (the OAuth token) and a short upload log (video ID, date and destination) are stored only on the owner's own computer, in a private folder outside any shared or synced location. They are not sent to Auras servers or to anyone else.</p>
+  <p>The access permission issued by Google (the OAuth token) and a short upload log (video ID, date and destination), the Meta access token and the comment and message inbox are stored only on the owner's own computer, in a private folder outside any shared or synced location. They are not sent to Auras servers or to anyone else.</p>
 
   <h3><span class="n">6</span>Who we share it with</h3>
-  <p>No one. Data is exchanged only with the platform that receives the upload (Google/YouTube, Meta or TikTok) and only as needed to complete it.</p>
+  <p>No one. Data is exchanged only with the platform involved (Google/YouTube, Meta or TikTok) and only as needed to publish or to send an approved reply.</p>
 
   <h3><span class="n">7</span>Retention, revoking access and deletion</h3>
   <ul>
     <li>Tokens are deleted when an account is disconnected from the app.</li>
     <li>You can revoke the app's access at any time in your Google Account: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li>To ask us to delete any data related to your account, write to <a href="mailto:hola@auras.pe">hola@auras.pe</a>. We answer within 10 business days.</li>
+    <li>Comments and messages in the inbox are kept only while the team needs them to manage the conversation. Facebook and Instagram users can ask us to delete the copy of their comments or messages, and brand owners can remove the app in Meta Business settings (Business integrations).</li>
+    <li id="deletion">To ask us to delete any data related to your account, write to <a href="mailto:hola@auras.pe">hola@auras.pe</a>. We answer within 10 business days.</li>
   </ul>
 
   <h3><span class="n">8</span>YouTube and Google terms</h3>
@@ -82,23 +93,34 @@
     <li><code>youtube.upload</code>: para subir los videos que el dueño aprobó.</li>
     <li><code>youtube.force-ssl</code>: para poner la miniatura y subir los subtítulos de esos mismos videos, y para leer el ID y el nombre del canal, de modo que el dueño confirme el destino correcto.</li>
   </ul>
-  <p>La app no lee tu correo, tus contactos, tu historial, tus suscripciones, tus comentarios ni ningún video privado que no haya subido ella misma.</p>
+  <p>De Google, la app no lee tu correo, tus contactos, tu historial, tus suscripciones, tus comentarios ni ningún video privado que no haya subido ella misma.</p>
+
+
+  <h3><span class="n">3b</span>Datos de Meta (Facebook e Instagram) a los que accede</h3>
+  <p>Por la API Graph de Meta, con los permisos que da la cuenta comercial de la marca, la app accede solo a los activos propios de la marca:</p>
+  <ul>
+    <li><strong>Comentarios</strong> en las publicaciones y anuncios de la marca: el texto, la fecha y el nombre público de quien comentó, para responderlo.</li>
+    <li><strong>Mensajes privados</strong> que le escriben a la marca por Messenger e Instagram Direct: los últimos mensajes de cada conversación y el nombre e ID públicos de quien escribe, solo para leerlos y enviar la respuesta aprobada dentro de la ventana de 24 horas de Meta.</li>
+    <li><strong>Publicación y estadísticas</strong> del contenido propio de la marca.</li>
+  </ul>
+  <p>La app nunca inicia conversaciones, no envía mensajes promocionales ni masivos y no usa los datos de mensajes o comentarios para publicidad, perfiles, venta ni para entrenar modelos de inteligencia artificial. Si un cliente pregunta por precios, stock o pagos, se le deriva al WhatsApp de la marca.</p>
 
   <h3><span class="n">4</span>Para qué los usamos</h3>
   <p>Solo para publicar el contenido que el dueño aprobó, en el canal que eligió al conectar la cuenta. No usamos los datos de Google para publicidad, perfiles ni analítica, no los vendemos y no los usamos para entrenar modelos de inteligencia artificial.</p>
   <div class="nota"><strong>Uso limitado.</strong> El uso y la transferencia de la información que Auras Publicador recibe de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</div>
 
   <h3><span class="n">5</span>Dónde se guardan</h3>
-  <p>El permiso de acceso que entrega Google (el token OAuth) y un registro corto de subidas (ID del video, fecha y destino) se guardan solo en la computadora del dueño, en una carpeta privada fuera de cualquier ubicación compartida o sincronizada. No se envían a servidores de Auras ni a nadie más.</p>
+  <p>El permiso de acceso que entrega Google (el token OAuth) un registro corto de subidas (ID del video, fecha y destino), la llave de acceso de Meta y la bandeja de comentarios y mensajes se guardan solo en la computadora del dueño, en una carpeta privada fuera de cualquier ubicación compartida o sincronizada. No se envían a servidores de Auras ni a nadie más.</p>
 
   <h3><span class="n">6</span>Con quién los compartimos</h3>
-  <p>Con nadie. Los datos solo se intercambian con la plataforma que recibe la subida (Google/YouTube, Meta o TikTok) y solo en lo necesario para completarla.</p>
+  <p>Con nadie. Los datos solo se intercambian con la plataforma correspondiente (Google/YouTube, Meta o TikTok) y solo en lo necesario para publicar o enviar una respuesta aprobada.</p>
 
   <h3><span class="n">7</span>Conservación, retiro del acceso y eliminación</h3>
   <ul>
     <li>Los tokens se borran cuando se desconecta una cuenta de la app.</li>
     <li>Puedes retirar el acceso de la app cuando quieras desde tu cuenta de Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li>Para pedirnos borrar cualquier dato relacionado con tu cuenta, escribe a <a href="mailto:hola@auras.pe">hola@auras.pe</a>. Respondemos en un máximo de 10 días hábiles.</li>
+    <li>Los comentarios y mensajes de la bandeja se guardan solo mientras el equipo los necesita para atender la conversación. Quien escribió por Facebook o Instagram puede pedirnos borrar la copia de sus comentarios o mensajes, y el dueño de la marca puede quitar la app en la configuración comercial de Meta (Integraciones comerciales).</li>
+    <li id="eliminacion">Para pedirnos borrar cualquier dato relacionado con tu cuenta, escribe a <a href="mailto:hola@auras.pe">hola@auras.pe</a>. Respondemos en un máximo de 10 días hábiles.</li>
   </ul>
   <p>Tratamos los datos personales conforme a la Ley N.º 29733, Ley de Protección de Datos Personales del Perú.</p>
 
